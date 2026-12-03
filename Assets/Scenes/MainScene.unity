@@ -443,7 +443,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   speed: 10
-  maxSpeed: 4
+  maxSpeed: 0
 --- !u!1 &292882818
 GameObject:
   m_ObjectHideFlags: 0
@@ -1894,7 +1894,7 @@ PrefabInstance:
     - target: {fileID: 3575530595634855835, guid: d36abb3ba9a3b4c4fb42bc2012c4bf3e, type: 3}
       propertyPath: m_Material
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 13400000, guid: 71998742e14620842b561109e73f85ef, type: 2}
     - target: {fileID: 5575105536778400088, guid: d36abb3ba9a3b4c4fb42bc2012c4bf3e, type: 3}
       propertyPath: m_Enabled
       value: 1

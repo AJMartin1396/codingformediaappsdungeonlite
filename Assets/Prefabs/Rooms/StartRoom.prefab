@@ -284,7 +284,7 @@ GameObject:
   - component: {fileID: 4376793541021628029}
   m_Layer: 0
   m_Name: StartRoom
-  m_TagString: Untagged
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -308,6 +308,7 @@ Transform:
   - {fileID: 4656347910121385314}
   - {fileID: 4676992505681888512}
   - {fileID: 4571355853418232660}
+  - {fileID: 6855532529387900171}
   - {fileID: 2401600670329935753}
   - {fileID: 3608320026198282683}
   - {fileID: 8312866601236654388}
@@ -455,7 +456,7 @@ GameObject:
   - component: {fileID: 6402873948072018378}
   - component: {fileID: 5832714207856728753}
   - component: {fileID: 6692498953438478466}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Plane
   m_TagString: Ground
   m_Icon: {fileID: 0}
@@ -847,9 +848,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 45
       objectReference: {fileID: 0}
+    - target: {fileID: 5373492390074954582, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
       propertyPath: m_Name
       value: JumpableWall (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_TagString
+      value: Ground
+      objectReference: {fileID: 0}
+    - target: {fileID: 7697941672228033635, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -860,6 +877,96 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
   m_PrefabInstance: {fileID: 1082299698836839746}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &8022618174321519389
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4376793541021628029}
+    m_Modifications:
+    - target: {fileID: 3160339752294964710, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.192295
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.175325
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.17654544
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.0783
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.2416
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.1299
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5373492390074954582, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Name
+      value: JumpableWall (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7697941672228033635, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+--- !u!4 &6855532529387900171 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3491888651188299286, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+  m_PrefabInstance: {fileID: 8022618174321519389}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8114833269618287382
 PrefabInstance:
@@ -1006,6 +1113,10 @@ PrefabInstance:
     - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
       propertyPath: m_Name
       value: JumpableWall
+      objectReference: {fileID: 0}
+    - target: {fileID: 6743902581046831772, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7697941672228033635, guid: 79aea743db96941e4ae4bfd7137f0ffb, type: 3}
       propertyPath: m_Size.x
